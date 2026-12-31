@@ -1,0 +1,34 @@
+title: model9876543
+x-stoplight:
+  id: cb96r3y2peljh
+x-tags:
+  - testyyyyyy
+  - tag98765
+type: object
+description: model9876
+required:
+  - id
+  - lkbhm
+  - lkjghj
+properties:
+  id:
+    type: string
+    x-stoplight:
+      id: f0qablpyixie5
+  khgdfxg:
+    type: string
+    x-stoplight:
+      id: p0pqdhic71wb8
+  lkbhm:
+    type: string
+    x-stoplight:
+      id: r9qehpkpjy6rk
+  jhghfhg:
+    type: string
+    x-stoplight:
+      id: nm6aq2q6hqojo
+    description: testinngg
+  lkjghj:
+    type: string
+    x-stoplight:
+      id: ceaqcl582cxxa
